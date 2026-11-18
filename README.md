@@ -26,10 +26,10 @@ python3 build.py   # scrive Bassi_completi.pdf
 
 ## Correggere errori OCR
 
-1. Elenca gli errori in `correzioni.txt`, una riga ciascuno: `ESERCIZIO BATTUTA RIGO NOTA: AZIONE`.
-   - `RIGO`: `alto` o `basso`; `NOTA`: n-esima nota/pausa di quel rigo nella battuta (da 1).
+1. Elenca gli errori in `correzioni.txt`, una riga ciascuno: `ESERCIZIO BATTUTA NOTA: AZIONE`.
+   - `NOTA`: n-esima nota/pausa del basso nella battuta (da 1).
    - `AZIONE`: `fa#3` (altezza), `durata 1/8` (1, 1/2, 1/4, 1/8, 1/16), `pausa`.
-   - Esempio: `3 5 basso 2: fa#3`
+   - Esempio: `3 5 2: fa#3`
 2. `python3 correggi.py` applica le correzioni ai MusicXML (e li formatta); le righe applicate sono marcate `#fatto`, quindi rilanciarlo è sicuro.
 3. `python3 correggi.py -b` fa lo stesso e poi rigenera il PDF (`build.py`).
 

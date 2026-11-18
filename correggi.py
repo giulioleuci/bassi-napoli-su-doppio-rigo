@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Applica correzioni.txt ai MusicXML. Uso: python3 correggi.py [-b]  (-b = poi lancia build.py)
 
-Una riga per errore:  ESERCIZIO BATTUTA RIGO NOTA: AZIONE      (# = commento)
-  RIGO = alto|basso ; NOTA = n-esima nota/pausa di quel rigo nella battuta (da 1)
+Una riga per errore:  ESERCIZIO BATTUTA NOTA: AZIONE      (# = commento)
+  NOTA = n-esima nota/pausa del basso (rigo inferiore) nella battuta (da 1)
   AZIONE = sol#4 | sib3 | do4      cambia altezza (do re mi fa sol la si, # b x bb, ottava)
          | durata 1/4 | 1/8 | ...  cambia durata (1, 1/2, 1/4, 1/8, 1/16; niente punti)
          | pausa                   la nota diventa pausa
@@ -19,9 +19,9 @@ ALT = {"#": 1, "##": 2, "x": 2, "b": -1, "bb": -2, "n": 0, "": 0}
 TYPE = {"1": "whole", "1/2": "half", "1/4": "quarter", "1/8": "eighth", "1/16": "16th", "1/32": "32nd"}
 
 
-def apply(es, bar, staff, idx, act, root):
+def apply(es, bar, idx, act, root):
     m = root.find(f".//measure[@number='{bar}']")
-    notes = [n for n in m.findall("note") if n.findtext("staff") == str(staff)]
+    notes = [n for n in m.findall("note") if n.findtext("staff") == "2"]  # solo bassi: rigo inferiore
     n = notes[idx - 1]
     a = act.lower().strip()
     if a == "pausa":
@@ -50,13 +50,13 @@ def main():
     for i, l in enumerate(lines):
         s = l.split("#", 1)[0] if not re.match(r"\s*\d", l) else re.sub(r"\s+#(?!\d).*$", "", l)
         if not re.match(r"\s*\d", s): continue
-        g = re.fullmatch(r"\s*(\d+)\s+(\d+)\s+(alto|basso)\s+(\d+)\s*:\s*(.+?)\s*", s)
+        g = re.fullmatch(r"\s*(\d+)\s+(\d+)\s+(\d+)\s*:\s*(.+?)\s*", s)
         if not g: sys.exit(f"riga {i+1} illeggibile: {l}")
-        es, bar, rigo, idx, act = int(g[1]), g[2], g[3], int(g[4]), g[5]
+        es, bar, idx, act = int(g[1]), g[2], int(g[3]), g[4]
         if act.lower().startswith("durata") and act.split()[1] not in TYPE: sys.exit(f"riga {i+1}: durata non ammessa")
         path = ROOT / "musicxml" / f"basso_{es:02d}.musicxml"
         trees.setdefault(es, ET.parse(path))
-        try: apply(es, bar, 1 if rigo == "alto" else 2, idx, act, trees[es].getroot())
+        try: apply(es, bar, idx, act, trees[es].getroot())
         except Exception as e: sys.exit(f"riga {i+1}: {e!r}  ({l})")
         lines[i] = "#fatto " + l
     for es, t in trees.items():

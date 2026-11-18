@@ -1,7 +1,7 @@
-# Errori OCR da correggere. Formato:  ESERCIZIO BATTUTA RIGO NOTA: AZIONE
-#   RIGO: alto | basso      NOTA: n-esima nota/pausa del rigo in quella battuta (da 1)
+# Errori OCR da correggere. Formato:  ESERCIZIO BATTUTA NOTA: AZIONE
+#   NOTA: n-esima nota/pausa del basso in quella battuta (da 1)
 #   AZIONE: sol#4 | sib3 | do4   -> cambia altezza
 #           durata 1/8           -> cambia durata (1, 1/2, 1/4, 1/8, 1/16)
 #           pausa                -> la nota diventa pausa
 # Esempio (decommenta):
-# 1 1 basso 2: re4
+# 1 1 2: re4
