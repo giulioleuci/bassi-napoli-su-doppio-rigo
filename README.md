@@ -12,6 +12,7 @@ La trascrizione dal PDF originale a MusicXML è stata fatta da un'intelligenza a
 ## Contenuto
 
 - `musicxml/` – i 80 file sorgente `basso_01.musicxml` … `basso_80.musicxml`. Correggi qui gli errori.
+- `correggi.py` / `correzioni.txt` – pipeline di correzione degli errori OCR (vedi sotto).
 - `build.py` – converte MusicXML → LilyPond → PDF e lo unisce alla copertina.
 - `copertina.tex` / `copertina.pdf` – copertina (XeLaTeX).
 
@@ -22,6 +23,15 @@ Servono `lilypond` (con `musicxml2ly`), `pdfunite` (poppler-utils) e il font EB 
 ```sh
 python3 build.py   # scrive Bassi_completi.pdf
 ```
+
+## Correggere errori OCR
+
+1. Elenca gli errori in `correzioni.txt`, una riga ciascuno: `ESERCIZIO BATTUTA RIGO NOTA: AZIONE`.
+   - `RIGO`: `alto` o `basso`; `NOTA`: n-esima nota/pausa di quel rigo nella battuta (da 1).
+   - `AZIONE`: `fa#3` (altezza), `durata 1/8` (1, 1/2, 1/4, 1/8, 1/16), `pausa`.
+   - Esempio: `3 5 basso 2: fa#3`
+2. `python3 correggi.py` applica le correzioni ai MusicXML (e li formatta); le righe applicate sono marcate `#fatto`, quindi rilanciarlo è sicuro.
+3. `python3 correggi.py -b` fa lo stesso e poi rigenera il PDF (`build.py`).
 
 ## Segnalare errori
 

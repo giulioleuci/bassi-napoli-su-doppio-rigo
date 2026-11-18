@@ -101,7 +101,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="start" />
+          <tied type="start" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -128,7 +128,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="stop" />
+          <tied type="stop" orientation="under" />
         </notations>
       </note>
       <note>
@@ -362,7 +362,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="start" />
+          <tied type="start" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -389,7 +389,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="stop" />
+          <tied type="stop" orientation="under" />
         </notations>
       </note>
       <note>
@@ -521,7 +521,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="start" />
+          <tied type="start" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -548,7 +548,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="stop" />
+          <tied type="stop" orientation="under" />
         </notations>
       </note>
       <note>
@@ -651,7 +651,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="start" />
+          <tied type="start" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -678,7 +678,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="stop" />
+          <tied type="stop" orientation="under" />
         </notations>
       </note>
       <note>
@@ -769,7 +769,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="start" />
+          <tied type="start" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -797,7 +797,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="stop" />
+          <tied type="stop" orientation="under" />
         </notations>
       </note>
       <note>
@@ -861,7 +861,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="start" />
+          <tied type="start" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -888,7 +888,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="stop" />
+          <tied type="stop" orientation="under" />
         </notations>
       </note>
       <note>
@@ -1077,7 +1077,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="start" />
+          <tied type="start" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -1105,7 +1105,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="stop" />
+          <tied type="stop" orientation="under" />
         </notations>
       </note>
       <note>
@@ -1242,7 +1242,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="start" />
+          <tied type="start" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -1270,7 +1270,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="stop" />
+          <tied type="stop" orientation="under" />
         </notations>
       </note>
       <note>
@@ -1892,7 +1892,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="start" />
+          <tied type="start" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -1919,7 +1919,7 @@
         <stem>down</stem>
         <staff>2</staff>
         <notations>
-          <tied type="stop" />
+          <tied type="stop" orientation="under" />
         </notations>
       </note>
       <note>
@@ -2089,7 +2089,7 @@
         <type>whole</type>
         <staff>2</staff>
         <notations>
-          <tied type="start" />
+          <tied type="start" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -2116,7 +2116,7 @@
         <type>whole</type>
         <staff>2</staff>
         <notations>
-          <tied type="stop" />
+          <tied type="stop" orientation="under" />
         </notations>
       </note>
     </measure>
@@ -2140,9 +2140,6 @@
         <voice>2</voice>
         <type>whole</type>
         <staff>2</staff>
-        <notations>
-          <fermata type="upright" />
-        </notations>
       </note>
       <barline location="right">
         <bar-style>light-heavy</bar-style>

@@ -46,7 +46,7 @@ def score(n, beat):
   \\new PianoStaff \\with {{
     instrumentName = \\markup \\override #'(font-name . "DejaVu Sans Bold") \\fontsize #5 "{n}"
     shortInstrumentName = ""
-  }} << \\new Staff {{ \\label #'b{n:02d} \\{v}a }} \\new Staff {{ \\{v}b }} >>
+  }} << \\new Staff \\with {{ \\override Tie.direction = #DOWN }} {{ \\label #'b{n:02d} \\{v}a }} \\new Staff \\with {{ \\override Tie.direction = #DOWN }} {{ \\{v}b }} >>
   \\layout {{
     indent = 1.9\\cm
     short-indent = 0

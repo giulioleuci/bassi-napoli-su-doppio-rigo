@@ -1554,9 +1554,6 @@
         <voice>2</voice>
         <type>whole</type>
         <staff>2</staff>
-        <notations>
-          <fermata type="upright" />
-        </notations>
       </note>
       <barline location="right">
         <bar-style>light-heavy</bar-style>
