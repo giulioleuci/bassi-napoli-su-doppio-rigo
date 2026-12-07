@@ -2,6 +2,7 @@
 """MusicXML -> LilyPond -> Bassi_completi.pdf (copertina + indice + esercizi di seguito)."""
 import re, subprocess
 from pathlib import Path
+from xml.etree import ElementTree as ET
 
 N = 80
 ROOT = Path(__file__).parent
@@ -62,8 +63,30 @@ defs, scores = [], []
 for n in range(1, N + 1):
     ly = OUT / f"b{n:02d}.ly"
     xml = ROOT / "musicxml" / f"basso_{n:02d}.musicxml"
-    subprocess.run(["musicxml2ly", "-o", str(ly), str(xml)], check=True, capture_output=True)
+    source = xml
+    accidentals = iter(())
+    if n >= 43:
+        tree = ET.parse(xml)
+        printed = tree.findall(".//note[staff='2']/accidental")
+        if printed:
+            # musicxml2ly 2.24 emits '?' for cautionary signs and ignores parentheses.
+            accidentals = iter([
+                "?" if a.get("parentheses", "yes" if a.get("cautionary") == "yes" else "no") == "yes" else "!"
+                for a in printed
+            ])
+            for accidental in printed:
+                accidental.set("cautionary", "yes")
+            source = OUT / xml.name
+            tree.write(source, encoding="utf-8", xml_declaration=True)
+    subprocess.run(["musicxml2ly", "-o", str(ly), str(source)], check=True, capture_output=True)
     m = re.search(r"PartPOneVoiceOne =.*?(?=% The score definition)", ly.read_text(), re.S).group(0)
+    if source != xml:
+        try:
+            m = re.sub(r"\s*\?(?=\d|\\(?:breve|longa|maxima)\b)", lambda _: next(accidentals), m)
+            if next(accidentals, None) is not None:
+                raise ValueError(f"{xml.name}: alterazioni esplicite perse nella conversione")
+        except StopIteration as exc:
+            raise ValueError(f"{xml.name}: alterazioni esplicite aggiunte nella conversione") from exc
     m = re.sub(r"\\(break|pageBreak)\b", "", m)
     m = m.replace("PartPOneVoiceOne", vn(n) + "a").replace("PartPOneVoiceTwo", vn(n) + "b")
     defs.append(m)

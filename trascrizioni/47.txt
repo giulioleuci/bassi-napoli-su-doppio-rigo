@@ -1,0 +1,32 @@
+1 [key 0] [time 2/2 cut]| la2:8 re3:8
+2| si2:4 do3:2 re3:2 mi3:4 re3:4
+3| do3:4 si2:4 do3:4 la2:4
+4| si2:16
+5| la2:8 la3:4 sol3:4
+6| fa#3:4 la3:4 fa3:4 mi3:4
+7| re#3:4 do#3:4 re3:4 si2:4
+8| mi3:8 fa#3:8
+9| sol3:8 re#3:8
+10| mi3:4 mi2:4 mi3:8~
+11| mi3:8 re3:8~
+12| re3:8 do3:8~
+13| do3:8 si2:8
+14| la2:8 re3:8
+15| sol2:8 sol3:8~
+16| sol3:8 fan3!:4 re3:4
+17| do#3:4 la2:4 re3:8~
+18| re3:8 do#3:8
+19| re3:4 re4:4 re4:4 do4:4
+20| sib3:16
+21| do4:4 sol3:4 do4:4 sib3:4
+22| la3:16
+23| sib3:4 fa3:4 si3:4 la3:4
+24| sol3:16
+25| la3:4 mi3:4 la3:4 sol3:4
+26| fa3:4 mi3:4 fa3:4 re3:4
+27| sin2!:8 mi3:8
+28| fa3:8 re3:4 si2:4
+29| mi3:16~
+30| mi3:16
+31| la2:8 re3:8
+32| la2:16

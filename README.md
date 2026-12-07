@@ -33,6 +33,10 @@ python3 build.py   # scrive Bassi_completi.pdf
 2. `python3 correggi.py` applica le correzioni ai MusicXML (e li formatta); le righe applicate sono marcate `#fatto`, quindi rilanciarlo è sicuro.
 3. `python3 correggi.py -b` fa lo stesso e poi rigenera il PDF (`build.py`).
 
+## Revisione dei bassi 43–80 (rilettura dalle immagini)
+
+I bassi 43–80 sono stati ritrascritti nota per nota da `IMMAGINI_BASSI/` con due letture indipendenti, arbitrate sulle differenze con ingrandimenti. Le trascrizioni testuali (sorgente di verità per questi bassi) sono in `trascrizioni/N.txt`; `tools/bt.py build N trascrizioni/N.txt` rigenera `musicxml/basso_N.musicxml`, `tools/check.py` segnala durate errate e salti di 7ª/9ª, `tools/diff.py` confronta due letture, `tools/zoom.py` ingrandisce l'immagine. La corona sull'ultima nota è aggiunta da `bt.py build`.
+
 ## Segnalare errori
 
 Apri una issue o una pull request indicando il numero dell'esercizio e la battuta.

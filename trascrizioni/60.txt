@@ -1,0 +1,38 @@
+1 [key 2] [time 2/2 cut]| R:2 re3:2 fa3:2 mi3:2 re3:8~
+2| re3:8 do3:8
+3| re3:4 fa3:4 re3:4 do3:4
+4| si2:4 re3:4 si2:4 la2:4
+5| sol#2:8 do3:8
+6| fa2:4 la2:2 do3:2 fa3:8~
+7| fa3:8 mi#3:8
+8| fa3:4 do3:4 fa3:4 min3!:4
+9| re3:16
+10| mi3:4 si2:4 mi3:4 re3:4
+11| do3:16
+12| re3:4 la2:4 re3:4 don3:4
+13| si2:4 sol2:4 sol3:8~
+14| sol3:8 fa3:8
+15| sol3:4 fa3:4 mi3:4 re3:4
+16| do#3!:8 fa3:8
+17| si2:8 si3:8~
+18| si3:8 la3:8~
+19| la3:8 sol3:8~
+20| sol3:8 fa3:8
+21| mi3:8 la3:8
+22| re3:8 re4:4 do4:4
+23| si3:4 la3:4 sol#3:8
+24| la3:4 la2:4 la3:8~
+25| la3:8 sol#3:8
+26| la3:8 la3:4 soln3!:4
+27| fa3:4 mi3:4 re#3:8
+28| mi3:8 mi4:8
+29| la3:8 re4:8
+30| sol3:8 don4:8
+31| fa3:8 si3:8
+32| mi3:4 sol3:4 mi3:4 re3:4
+33| do#3!:4 la2:4 si2:4 do3:4
+34| re3:8 la3:8
+35| si3:8 sol3:8
+36| la3:16~
+37| la3:16
+38| re3:16
