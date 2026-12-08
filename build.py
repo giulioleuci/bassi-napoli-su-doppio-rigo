@@ -19,10 +19,10 @@ HEAD = r'''\version "2.24.4"
   indent = 0
   first-page-number = 2
   print-first-page-number = ##t
-  system-system-spacing.basic-distance = 18
-  system-system-spacing.padding = 3
-  score-system-spacing.basic-distance = 18
-  score-system-spacing.padding = 3
+  system-system-spacing.basic-distance = 16
+  system-system-spacing.padding = 2
+  score-system-spacing.basic-distance = 20
+  score-system-spacing.padding = 2
   ragged-bottom = ##t
   tagline = ##f
   oddHeaderMarkup = \markup \fill-line { " " \fromproperty #'page:page-number-string }
@@ -42,7 +42,6 @@ def vn(n):
 def score(n, beat):
     v = vn(n)
     return f'''
-\markup \vspace #2
 \\score {{
   \\new PianoStaff \\with {{
     instrumentName = \\markup \\override #'(font-name . "DejaVu Sans Bold") \\fontsize #5 "{n}"
