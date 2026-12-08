@@ -78,19 +78,16 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -107,27 +104,22 @@
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
         <voice>2</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <staff>2</staff>
-        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -138,9 +130,7 @@
         <duration>2</duration>
         <voice>2</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <staff>2</staff>
-        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -151,7 +141,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -163,7 +152,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -180,13 +168,11 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -198,7 +184,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -211,7 +196,6 @@
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -219,7 +203,6 @@
       </note>
     </measure>
     <measure number="4">
-      <print new-system="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -239,7 +222,6 @@
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -248,13 +230,11 @@
       <note>
         <pitch>
           <step>D</step>
-          <alter>0</alter>
           <octave>4</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -277,31 +257,26 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>D</step>
-          <alter>0</alter>
           <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>C</step>
-          <alter>0</alter>
           <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -313,7 +288,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -330,31 +304,26 @@
       <note>
         <pitch>
           <step>A</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
         <accidental>natural</accidental>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>D</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
     <measure number="7">
-      <print new-system="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -367,38 +336,38 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>2</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <words>6</words>
+        </direction-type>
+        <staff>2</staff>
+      </direction>
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -418,14 +387,12 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -434,14 +401,12 @@
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -461,14 +426,12 @@
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -484,7 +447,6 @@
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -492,7 +454,6 @@
       </note>
     </measure>
     <measure number="10">
-      <print new-system="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -512,7 +473,6 @@
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -521,13 +481,11 @@
       <note>
         <pitch>
           <step>D</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -544,7 +502,6 @@
       <note>
         <pitch>
           <step>C</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>16</duration>
@@ -572,24 +529,20 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>D</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
     <measure number="13">
-      <print new-page="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -602,27 +555,22 @@
       <note>
         <pitch>
           <step>C</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>D</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
         <voice>2</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <staff>2</staff>
-        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -633,20 +581,16 @@
         <duration>2</duration>
         <voice>2</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <staff>2</staff>
-        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -658,7 +602,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -675,13 +618,11 @@
       <note>
         <pitch>
           <step>D</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -693,7 +634,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -706,7 +646,6 @@
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -733,7 +672,6 @@
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -742,19 +680,16 @@
       <note>
         <pitch>
           <step>A</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
         <accidental>natural</accidental>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
     <measure number="16">
-      <print new-system="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -773,7 +708,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -785,7 +719,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -798,7 +731,6 @@
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -825,7 +757,6 @@
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -840,8 +771,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <accidental cautionary="yes">flat</accidental>
-        <stem>down</stem>
+        <accidental>flat</accidental>
         <staff>2</staff>
       </note>
     </measure>
@@ -858,25 +788,21 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>C</step>
-          <alter>0</alter>
           <octave>4</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -888,12 +814,10 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
     <measure number="19">
-      <print new-system="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -912,32 +836,27 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -957,14 +876,12 @@
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -973,14 +890,12 @@
       <note>
         <pitch>
           <step>E</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
         <accidental>natural</accidental>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -997,38 +912,38 @@
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>2</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
+      <direction placement="above">
+        <direction-type>
+          <words>♭6</words>
+        </direction-type>
+        <staff>2</staff>
+      </direction>
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -1036,7 +951,6 @@
       </note>
     </measure>
     <measure number="22">
-      <print new-system="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -1049,14 +963,12 @@
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -1072,7 +984,6 @@
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -1099,7 +1010,6 @@
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -1116,7 +1026,6 @@
         <voice>2</voice>
         <type>half</type>
         <accidental>flat</accidental>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -1143,7 +1052,6 @@
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -1152,18 +1060,15 @@
       <note>
         <pitch>
           <step>C</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
     <measure number="25">
-      <print new-page="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -1182,21 +1087,17 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>C</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
         <voice>2</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <staff>2</staff>
-        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -1208,9 +1109,7 @@
         <voice>2</voice>
         <type>eighth</type>
         <accidental>flat</accidental>
-        <stem>down</stem>
         <staff>2</staff>
-        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -1221,7 +1120,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -1233,7 +1131,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -1250,13 +1147,11 @@
       <note>
         <pitch>
           <step>C</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -1268,7 +1163,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -1281,7 +1175,6 @@
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -1308,7 +1201,6 @@
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -1317,13 +1209,11 @@
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -1335,12 +1225,10 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
     <measure number="28">
-      <print new-system="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -1353,13 +1241,11 @@
       <note>
         <pitch>
           <step>D</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -1371,7 +1257,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -1384,7 +1269,6 @@
         <tie type="start" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -1411,7 +1295,6 @@
         <tie type="stop" />
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -1420,13 +1303,11 @@
       <note>
         <pitch>
           <step>D</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -1449,24 +1330,20 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
     <measure number="31">
-      <print new-system="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -1479,27 +1356,22 @@
       <note>
         <pitch>
           <step>F</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>G</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
         <voice>2</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <staff>2</staff>
-        <beam number="1">begin</beam>
       </note>
       <note>
         <pitch>
@@ -1510,9 +1382,7 @@
         <duration>2</duration>
         <voice>2</voice>
         <type>eighth</type>
-        <stem>down</stem>
         <staff>2</staff>
-        <beam number="1">end</beam>
       </note>
       <note>
         <pitch>
@@ -1523,7 +1393,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -1535,7 +1404,6 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -1552,13 +1420,11 @@
       <note>
         <pitch>
           <step>C</step>
-          <alter>0</alter>
           <octave>3</octave>
         </pitch>
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -1570,20 +1436,17 @@
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
         <pitch>
           <step>A</step>
-          <alter>0</alter>
           <octave>2</octave>
         </pitch>
         <duration>4</duration>
         <voice>2</voice>
         <type>quarter</type>
         <accidental>natural</accidental>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -1614,7 +1477,6 @@
       </note>
     </measure>
     <measure number="34">
-      <print new-system="yes" />
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>16</duration>
@@ -1659,7 +1521,6 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -1671,7 +1532,6 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
-        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -1695,9 +1555,12 @@
         <voice>2</voice>
         <type>whole</type>
         <staff>2</staff>
+        <notations>
+          <fermata type="upright" />
+        </notations>
       </note>
       <barline location="right">
-        <bar-style>light-heavy</bar-style>
+        <bar-style>light-light</bar-style>
       </barline>
     </measure>
   </part>

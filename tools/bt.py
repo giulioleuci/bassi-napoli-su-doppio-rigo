@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 IT = dict(C='do', D='re', E='mi', F='fa', G='sol', A='la', B='si'); ST = {v: k for k, v in IT.items()}
 SYM = {1: '#', 2: '##', -1: 'b', -2: 'bb', 0: ''}
 ACC = {1: 'sharp', 2: 'double-sharp', -1: 'flat', -2: 'flat-flat', 0: 'natural'}
-TYPE = {16: ('whole', 0), 12: ('half', 1), 8: ('half', 0), 6: ('quarter', 1), 4: ('quarter', 0), 3: ('eighth', 1), 2: ('eighth', 0), 1: ('16th', 0)}
+TYPE = {32: ('breve', 0), 24: ('whole', 1), 16: ('whole', 0), 12: ('half', 1), 8: ('half', 0), 6: ('quarter', 1), 4: ('quarter', 0), 3: ('eighth', 1), 2: ('eighth', 0), 1: ('16th', 0)}
 ORDER = 'FCGDAEB'
 def keyalt(fifths):  # step -> alter in chiave
     d = {}

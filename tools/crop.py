@@ -2,7 +2,7 @@ import sys, numpy as np
 from PIL import Image, ImageOps
 ROOT='/home/giulio/Desktop/bassi-napoli-su-doppio-rigo'
 def systems(n, out, scale=3):
-    im=Image.open(f'{ROOT}/IMMAGINI_BASSI/basso_{n}.png').convert('L')
+    im=Image.open(f'{ROOT}/IMMAGINI_BASSI/basso_{n:02d}.png').convert('L')
     a=np.array(im)<120
     ink=a[:,100:800].sum(1)
     on=ink>6

@@ -1,0 +1,25 @@
+1 [key 1] [time 4/4 common]| mi3:4 sol3:4 si3:4 re4:4
+2| si3:4 re#3:4 mi3:8
+3| fa3:4 si3:4 mi3:8
+4| do#3:8 fa3:8
+5| si2:4 re3:4 fa3:4 sol3:4
+6| fa3:4 la#2:4 si2:4 si3:4
+7| ren4?:4 si3:4 fa3:4 sol3:4
+8| re3:8 sol3:4 mi3:4
+9| do#3:8 re3:4 la3:4
+10| si3:8 la3:4 do#3:4
+11| re3:4 fa3:4 la3:4 si3:4
+12| la3:8 re3:4 ren4!:4
+13| si3:4 la3:4 sol3:4 fa3:4
+14| sol3:4 re3:4 mi3:8
+15| re3:4 fa2:4 sol2:4 si2:4
+16| do3:8 re3:8
+17| sol3:4 la3:4 sol3:4 fan3:4
+18| mi3:4 re3:4 do3:4 do4:4
+19| la3:4 fa#3!:4 si3:4 re#3:4
+20| mi3:4 sol3:4 si3:4 re4:4
+21| si3:4 re#3:4 mi3:4 sol3:4
+22| fa3:8 si3:4 re#3:4
+23| mi3:8 la2:8
+24| si2:16
+25| mi3:16

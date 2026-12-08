@@ -1,0 +1,23 @@
+1 [key 0] [time 2/2 n]| do3:8 do4:8
+2| la3:8 fa3:8
+3| re3:8 sol3:8
+4| do3:8 do4:8
+5| la3:8 fa#3:8
+6| sol3:8 mi3:8
+7| do3:8 re3:8
+8| sol2:8 fan3?:8
+9| mi3:8 do3:8
+10| re3:8 sol3:8
+11| do3:8 sib3:8
+12| la3:8 fa3:8
+13| sol3:8 do4:8
+14| fa3:8 mi3:8
+15| fa3:8 la3:8
+16| do4:8 sib3:8
+17| la3:8 fa3:8
+18| re3:8 sin2!:8
+19| do3:8 mi3:8
+20| re3:8 sol3:8
+21| do3:8 fa3:8
+22| sol3:16
+23| do3:16

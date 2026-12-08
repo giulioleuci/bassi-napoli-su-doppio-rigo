@@ -1,0 +1,36 @@
+1 [key -3] [time 2/2 n]| mi3:8 sol3:8
+2| fa3:4 sol3:2 la3:2 si3:4 la3:4
+3| sol3:4 mi3:4 mi4:8~
+4| mi4:8 re4:8
+5| mi4:4 re4:4 do4:4 si3:4
+6| lan3:8 re3:8
+7| sol3:4 sol2:4 {6}sol3:8~
+8| sol3:8 fa3:8~
+9| fa3:8 mi3:8~
+10| mi3:8 re3:8
+11| do3:16
+12| si2:8 re3:8
+13| do3:4 re3:2 mi3:2 fa3:4 mi3:4
+14| re3:4 si2:4 si3:8~
+15| si3:8 lan3:8
+16| si3:4 si2:4 si3:8~
+17| si3:8 lab3!:8
+18| sol3:8 do4:4 si3:4
+19| la3:4 sol3:4 fa3:8~
+20| fa3:8 min3:8
+21| fa3:4 fa2:4 {♭6}fa3:8~
+22| fa3:8 mi3:8~
+23| mi3:8 reb3:8~
+24| reb3:8 do3:8
+25| si2:4 do3:2 reb3:2 mi3:4 re3:4
+26| do3:4 la2:4 la3:8~
+27| la3:8 sol3:4 mi3:4
+28| re3:4 si2:4 mi3:8~
+29| mi3:8 re3:8
+30| mi3:8 sol3:8
+31| fa3:4 sol3:2 la3:2 si3:4 si2:4
+32| do3:8 la2:4 lan2:4
+33| si2:16~
+34| si2:16
+35| mi2:8 la2:8
+36| mi2:16
