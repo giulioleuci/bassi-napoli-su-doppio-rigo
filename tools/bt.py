@@ -110,10 +110,7 @@ def build(n, txt):
             x += '</note>'
             prev_tie = (step, o, al) if tie and pc != 'R' else None
         if tot != mlen: print(f'ATTENZIONE battuta {bar}: durata {tot} != {mlen}', file=sys.stderr)
-        if li == len(lines) - 1:  # corona sull'ultima nota (presente in tutte le immagini)
-            i = x.rfind('</note>'); seg = x[:i]
-            seg = seg[:-len('</notations>')] + '<fermata type="upright"/></notations>' if seg.endswith('</notations>') else seg + '<notations><fermata type="upright"/></notations>'
-            x = seg + x[i:]
+        # no fermata finale (rimosse su richiesta)
         if li == len(lines) - 1: x += '<barline location="right"><bar-style>light-light</bar-style></barline>'
         ms.append(x + '</measure>')
     out = head + ''.join(ms) + '</part></score-partwise>'

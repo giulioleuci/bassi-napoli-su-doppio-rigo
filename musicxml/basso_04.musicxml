@@ -77,6 +77,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -88,6 +89,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -101,12 +103,6 @@
       <backup>
         <duration>16</duration>
       </backup>
-      <direction placement="above">
-        <direction-type>
-          <words>7</words>
-        </direction-type>
-        <staff>2</staff>
-      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -115,6 +111,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -125,6 +122,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -146,6 +144,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -156,6 +155,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -177,6 +177,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -187,6 +188,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -200,12 +202,6 @@
       <backup>
         <duration>16</duration>
       </backup>
-      <direction placement="above">
-        <direction-type>
-          <words>7</words>
-        </direction-type>
-        <staff>2</staff>
-      </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -214,6 +210,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -224,6 +221,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -245,6 +243,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -255,6 +254,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -276,6 +276,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -286,6 +287,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -307,6 +309,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -318,6 +321,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -339,6 +343,7 @@
         <duration>16</duration>
         <voice>2</voice>
         <type>whole</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -360,6 +365,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -370,6 +376,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -392,6 +399,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -402,6 +410,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -423,6 +432,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -433,6 +443,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -454,6 +465,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -464,6 +476,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -486,6 +499,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -496,6 +510,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -517,6 +532,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -527,6 +543,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -548,6 +565,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -559,6 +577,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -580,6 +599,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -590,6 +610,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -611,6 +632,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <note>
@@ -621,6 +643,7 @@
         <duration>8</duration>
         <voice>2</voice>
         <type>half</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -643,6 +666,7 @@
         <tie type="start" />
         <voice>2</voice>
         <type>whole</type>
+        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -668,6 +692,7 @@
         <tie type="stop" />
         <voice>2</voice>
         <type>whole</type>
+        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -692,10 +717,8 @@
         <duration>16</duration>
         <voice>2</voice>
         <type>whole</type>
+        <stem>down</stem>
         <staff>2</staff>
-        <notations>
-          <fermata type="upright" />
-        </notations>
       </note>
       <barline location="right">
         <bar-style>light-light</bar-style>

@@ -776,6 +776,7 @@
         <duration>16</duration>
         <voice>2</voice>
         <type>whole</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
     </measure>
@@ -834,6 +835,7 @@
         <duration>16</duration>
         <voice>2</voice>
         <type>whole</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <barline location="right">

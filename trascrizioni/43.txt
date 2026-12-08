@@ -1,5 +1,5 @@
 1 [key 0] [time 4/4 common]| do4:8 la3:4 fa3:4
-2| sol3:8 do3:4 do4:2 la3:2
+2| sol3:8 do3:4 do4:2 si3:2
 3| la3:2 sol3:2 fa3:2 mi3:2 re3:4 sol3:4
 4| do3:4 do4:4 la3:4 fa3:4
 5| sol3:8 do3:4 do4:4

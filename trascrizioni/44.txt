@@ -42,7 +42,7 @@
 42| la3:4 sol#3:4 fa3:8~
 43| fa3:8 mi#3:8
 44| fa3:4 fa2:4 fa3:8
-45| soln3:8 fa3:4 re3:4
+45| soln3?:8 fa3:4 re3:4
 46| do3:4 la2:4 re3:4 fa3:4
 47| sol3:4 mi3:4 la3:8
 48| si3:8 fa3:4 sol3:4

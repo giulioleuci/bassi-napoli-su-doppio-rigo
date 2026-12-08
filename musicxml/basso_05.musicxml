@@ -644,6 +644,7 @@
         <tie type="start" />
         <voice>2</voice>
         <type>whole</type>
+        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="start" orientation="under" />
@@ -670,6 +671,7 @@
         <tie type="stop" />
         <voice>2</voice>
         <type>whole</type>
+        <stem>down</stem>
         <staff>2</staff>
         <notations>
           <tied type="stop" orientation="under" />
@@ -731,6 +733,7 @@
         <duration>16</duration>
         <voice>2</voice>
         <type>whole</type>
+        <stem>down</stem>
         <staff>2</staff>
       </note>
       <barline location="right">
