@@ -9,12 +9,15 @@ Trascrizione su doppio rigo degli 80 bassi di *Bassi per lo studio dell'armonia 
 La trascrizione dal PDF originale a MusicXML è stata fatta da un'intelligenza artificiale e **può contenere errori** (note, alterazioni, durate, chiavi, tempi, pause, legature).
 **Controlla ogni esercizio contro l'originale prima di usarlo.**
 
+È presente anche una lettura OMR automatica ottenuta con [HOMR](https://github.com/liebharc/homr) in `BASSI_HOMR/` (un MusicXML per basso e `Bassi_completi_HOMR.pdf`), utile come confronto.
+
 ## Contenuto
 
-- `musicxml/` – i 80 file sorgente `basso_01.musicxml` … `basso_80.musicxml`. Correggi qui gli errori.
-- `correggi.py` / `correzioni.txt` – pipeline di correzione degli errori OCR (vedi sotto).
-- `build.py` – converte MusicXML → LilyPond → PDF e lo unisce alla copertina.
-- `copertina.tex` / `copertina.pdf` – copertina (XeLaTeX).
+- `musicxml/` – 80 file sorgente `basso_01.musicxml` … `basso_80.musicxml` (da correggere qui).
+- `BASSI_HOMR/` – lettura OMR alternativa generata con HOMR.
+- `correggi.py` / `correzioni.txt` – applica correzioni puntuali ai MusicXML.
+- `build.py` – genera i PDF dei singoli bassi e assembla `Bassi_completi.pdf`.
+- `copertina.tex` / `copertina.pdf` – copertina.
 
 ## Rigenerare il PDF
 
@@ -24,18 +27,14 @@ Servono `lilypond` (con `musicxml2ly`), `pdfunite` (poppler-utils) e il font EB 
 python3 build.py   # scrive Bassi_completi.pdf
 ```
 
-## Correggere errori OCR
+## Correggere errori
 
-1. Elenca gli errori in `correzioni.txt`, una riga ciascuno: `ESERCIZIO BATTUTA NOTA: AZIONE`.
+1. Aggiungi una riga in `correzioni.txt`: `ESERCIZIO BATTUTA NOTA: AZIONE`.
    - `NOTA`: n-esima nota/pausa del basso nella battuta (da 1).
-   - `AZIONE`: `fa#3` (altezza), `durata 1/8` (1, 1/2, 1/4, 1/8, 1/16), `pausa`.
+   - `AZIONE`: `fa#3` (altezza), `durata 1/8` (`1`, `1/2`, `1/4`, `1/8`, `1/16`), `pausa`.
    - Esempio: `3 5 2: fa#3`
-2. `python3 correggi.py` applica le correzioni ai MusicXML (e li formatta); le righe applicate sono marcate `#fatto`, quindi rilanciarlo è sicuro.
-3. `python3 correggi.py -b` fa lo stesso e poi rigenera il PDF (`build.py`).
-
-## Revisione dei bassi 43–80 (rilettura dalle immagini)
-
-I bassi 43–80 sono stati ritrascritti nota per nota da `IMMAGINI_BASSI/` con due letture indipendenti, arbitrate sulle differenze con ingrandimenti. Le trascrizioni testuali (sorgente di verità per questi bassi) sono in `trascrizioni/N.txt`; `tools/bt.py build N trascrizioni/N.txt` rigenera `musicxml/basso_N.musicxml`, `tools/check.py` segnala durate errate e salti di 7ª/9ª, `tools/diff.py` confronta due letture, `tools/zoom.py` ingrandisce l'immagine. La corona sull'ultima nota è aggiunta da `bt.py build`.
+2. `python3 correggi.py` applica le correzioni (marca le righe applicate con `#fatto`).
+3. `python3 correggi.py -b` applica le correzioni e rigenera il PDF.
 
 ## Segnalare errori
 
@@ -43,4 +42,4 @@ Apri una issue o una pull request indicando il numero dell'esercizio e la battut
 
 ## Diritti
 
-L'opera originale appartiene ai rispettivi titolari; questo repository contiene solo la trascrizione e non include la scansione originale.
+L'opera originale appartiene ai rispettivi titolari; questo repository contiene solo trascrizioni e non include la scansione originale.
