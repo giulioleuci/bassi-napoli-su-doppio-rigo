@@ -11,7 +11,7 @@ OUT.mkdir(exist_ok=True)
 
 HEAD = r'''\version "2.24.4"
 \pointAndClickOff
-#(set-global-staff-size 22)
+#(set-global-staff-size 19)
 \paper {
   paper-width = 21\cm  paper-height = 29.7\cm
   top-margin = 1.2\cm  bottom-margin = 1.2\cm
